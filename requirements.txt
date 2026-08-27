@@ -1,0 +1,13 @@
+customtkinter>=5.2.0
+Pillow>=10.0.0
+requests>=2.31.0
+cryptography>=42.0.0
+pyzipper>=0.3.6
+py7zr>=0.20.0
+msoffcrypto-tool>=5.4.0
+pikepdf>=9.0.0
+holehe>=1.61
+maigret>=0.4.4
+h8mail>=2.5.6
+python-whois>=0.9.4
+dnspython>=2.6.1
